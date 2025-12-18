@@ -1,0 +1,15 @@
+# Data folders
+data/raw/
+data/staging/
+data/analytics/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
